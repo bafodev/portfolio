@@ -42,8 +42,7 @@ export default function HomePage() {
           </h1>
           <p className="max-w-4xl text-center text-xs md:text-base text-slate-100 tracking-wider">
             Développeur web Full‑Stack en reconversion professionnelle et agé de
-            29 ans, je suis actuellement en formation DWWM au sein de l’école
-            forEach Academy, où je consolide mes compétences en front‑end,
+            30 ans, je suis récemment diplômé du titre professionnel DWWM. J'ai développé des compétences solides en front‑end,
             back‑end, création d’API et gestion de bases de données. <br /> Fort
             d’une expérience significative dans la relation client et le
             pilotage d’activités digitales, je mets à profit mon sens de
@@ -51,7 +50,7 @@ export default function HomePage() {
             efficaces et centrées utilisateur. <br />
             Curieux, rigoureux et autonome, j’apprécie particulièrement les
             environnements collaboratifs qui favorisent l’échange et la qualité
-            du produit final. <br /> À la recherche d’opportunités, notamment d'une alternance, je vous invite à découvrir mon portfolio pour explorer mes
+            du produit final. <br /> À la recherche d’opportunités en Afrique, plus précisément au Maroc, je vous invite à découvrir mon portfolio pour explorer mes
             projets et ma progression technique.
           </p>
         </section>
